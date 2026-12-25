@@ -1,12 +1,16 @@
-<img src="assets/cabecalho.svg" width="100%" alt="Privacy Applications Group: engenharia de bots para Discord">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/cabecalho-m.svg">
+  <img src="assets/cabecalho.svg" width="100%" alt="Privacy Applications Group: engenharia de bots para Discord">
+</picture>
 
 ## Sobre
 
 Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração para comunidades no Discord. Vendas, atendimento, recrutamento, segurança e automação em um só produto, configurado por um painel e isolado por servidor.
 
-| 68 | 24 | 170 mil | 578 |
-|:---:|:---:|:---:|:---:|
-| comandos | módulos | linhas de Python | testes automatizados |
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/metricas-m.svg">
+  <img src="assets/metricas.svg" width="100%" alt="68 comandos, 22 módulos, 170 mil linhas de Python e 578 testes">
+</picture>
 
 ## PrivacyBOT
 
@@ -34,11 +38,17 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 ## Arquitetura
 
-<img src="assets/arquitetura.svg" width="100%" alt="Arquitetura: Discord, aplicação, MongoDB, domínios, regras de negócio e integrações">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/mapa-m.svg">
+  <img src="assets/mapa.svg" width="100%" alt="Mapa do sistema completo do PrivacyBOT e como as partes se conectam">
+</picture>
 
 ## Entrega e operação
 
-<img src="assets/entrega.svg" width="100%" alt="Desenvolvimento, publicação, verificação, troca e retorno automático">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/entrega-m.svg">
+  <img src="assets/entrega.svg" width="100%" alt="Desenvolvimento, publicação, verificação, troca e retorno automático">
+</picture>
 
 ## Decisões de engenharia
 
@@ -66,13 +76,18 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 | Documento | Conteúdo |
 |---|---|
+| [Arquitetura](docs/ARQUITETURA.md) | Camadas, caminho de uma interação e isolamento |
+| [Estudos de caso](docs/ESTUDOS-DE-CASO.md) | Problemas reais, decisões e custos |
 | [Como começar](docs/COMECAR.md) | Primeiros passos para administrar um servidor |
 | [Novidades](docs/NOVIDADES.md) | O que mudou em cada versão |
 | [Segurança](SECURITY.md) | Cuidados e como avisar uma falha |
 
 ## Atividade
 
-<img src="assets/atividade.svg" width="100%" alt="Contribuições nos últimos 12 meses">
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/atividade-m.svg">
+  <img src="assets/atividade.svg" width="100%" alt="Contribuições nos últimos 12 meses">
+</picture>
 
 ---
 
