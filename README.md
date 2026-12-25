@@ -34,7 +34,7 @@ Desenvolvemos o **PrivacyBOT**, um bot para administrar comunidades no Discord a
 ## 🔄 Como funciona uma compra no mercado
 
 ```mermaid
-flowchart LR
+flowchart TD
     A[📢 Anúncio] --> B[🔎 Análise da equipe]
     B --> C[💳 Compra por PIX]
     C --> D[📦 Entrega no privado]
