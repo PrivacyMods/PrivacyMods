@@ -3,6 +3,10 @@
   <img src="assets/cabecalho.svg" width="100%" alt="Privacy Applications Group: engenharia de bots para Discord">
 </picture>
 
+<p align="center">
+  <a href="https://privacymods.github.io"><img src="assets/botao.svg" width="460" alt="Abrir a experiência interativa"></a>
+</p>
+
 ## Sobre
 
 Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração para comunidades no Discord. Vendas, atendimento, recrutamento, segurança e automação em um só produto, configurado por um painel e isolado por servidor.
@@ -13,6 +17,15 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 </picture>
 
 ## PrivacyBOT
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/escopo-m.svg">
+  <img src="assets/escopo.svg" width="100%" alt="Áreas do PrivacyBOT">
+</picture>
+
+<details>
+<summary>Ver em texto</summary>
+<br>
 
 | Domínio | Escopo |
 |---|---|
@@ -25,6 +38,8 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 | **Comunidades de jogo** | Estrutura de servidor, equipes, salas de voz e gestão de facção |
 | **Inteligência artificial** | Assistente no servidor e apoio à moderação |
 | **Plataforma** | Planos e extensões por servidor, personalização, diagnóstico e backup |
+
+</details>
 
 <details>
 <summary><b>Experiência de uso</b></summary>
@@ -52,6 +67,15 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 ## Decisões de engenharia
 
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/decisoes-m.svg">
+  <img src="assets/decisoes.svg" width="100%" alt="Decisões de engenharia">
+</picture>
+
+<details>
+<summary>Ver em texto</summary>
+<br>
+
 | Problema | Decisão |
 |---|---|
 | A configuração de um servidor não pode afetar outro | Contexto de comunidade em toda leitura e escrita |
@@ -62,7 +86,18 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 | O banco não pode crescer para sempre | Retenção definida e limpeza de dados encerrados |
 | Perda de dados precisa ter volta | Backup diário criptografado |
 
+</details>
+
 ## Stack
+
+<picture>
+  <source media="(max-width: 600px)" srcset="assets/stack-m.svg">
+  <img src="assets/stack.svg" width="100%" alt="Tecnologias usadas">
+</picture>
+
+<details>
+<summary>Ver em texto</summary>
+<br>
 
 | Camada | Tecnologia |
 |---|---|
@@ -71,6 +106,8 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 | Dados | MongoDB Atlas |
 | Pagamentos | API do Mercado Pago |
 | Infraestrutura | Linux, systemd, Oracle Cloud, Docker |
+
+</details>
 
 ## Documentação
 
