@@ -1,7 +1,4 @@
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/cabecalho-m.svg">
-  <img src="assets/cabecalho.svg" width="100%" alt="Privacy Applications Group: engenharia de bots para Discord">
-</picture>
+<img src="assets/cabecalho.svg" width="100%" alt="Privacy Applications Group: engenharia de bots para Discord">
 
 <p align="center">
   <a href="https://privacymods.github.io"><img src="assets/botao.svg" width="460" alt="Abrir a experiência interativa"></a>
@@ -11,17 +8,11 @@
 
 Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração para comunidades no Discord. Vendas, atendimento, recrutamento, segurança e automação em um só produto, configurado por um painel e isolado por servidor.
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/metricas-m.svg">
-  <img src="assets/metricas.svg" width="100%" alt="68 comandos, 22 módulos, 170 mil linhas de Python e 578 testes">
-</picture>
+<img src="assets/metricas.svg" width="100%" alt="68 comandos, 22 módulos, 170 mil linhas de Python e 578 testes">
 
 ## PrivacyBOT
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/escopo-m.svg">
-  <img src="assets/escopo.svg" width="100%" alt="Áreas do PrivacyBOT">
-</picture>
+<img src="assets/escopo.svg" width="100%" alt="Áreas do PrivacyBOT">
 
 <details>
 <summary>Ver em texto</summary>
@@ -53,24 +44,15 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 ## Arquitetura
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/mapa-m.svg">
-  <img src="assets/mapa.svg" width="100%" alt="Mapa do sistema completo do PrivacyBOT e como as partes se conectam">
-</picture>
+<img src="assets/mapa.svg" width="100%" alt="Mapa do sistema completo do PrivacyBOT e como as partes se conectam">
 
 ## Entrega e operação
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/entrega-m.svg">
-  <img src="assets/entrega.svg" width="100%" alt="Desenvolvimento, publicação, verificação, troca e retorno automático">
-</picture>
+<img src="assets/entrega.svg" width="100%" alt="Desenvolvimento, publicação, verificação, troca e retorno automático">
 
 ## Decisões de engenharia
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/decisoes-m.svg">
-  <img src="assets/decisoes.svg" width="100%" alt="Decisões de engenharia">
-</picture>
+<img src="assets/decisoes.svg" width="100%" alt="Decisões de engenharia">
 
 <details>
 <summary>Ver em texto</summary>
@@ -90,10 +72,7 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 ## Stack
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/stack-m.svg">
-  <img src="assets/stack.svg" width="100%" alt="Tecnologias usadas">
-</picture>
+<img src="assets/stack.svg" width="100%" alt="Tecnologias usadas">
 
 <details>
 <summary>Ver em texto</summary>
@@ -121,10 +100,7 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 
 ## Atividade
 
-<picture>
-  <source media="(max-width: 600px)" srcset="assets/atividade-m.svg">
-  <img src="assets/atividade.svg" width="100%" alt="Contribuições nos últimos 12 meses">
-</picture>
+<img src="assets/atividade.svg" width="100%" alt="Contribuições nos últimos 12 meses">
 
 ---
 
