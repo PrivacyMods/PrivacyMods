@@ -62,6 +62,14 @@ Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração par
 | Pagamentos | API do Mercado Pago |
 | Infraestrutura | Linux, systemd, Oracle Cloud, Docker |
 
+## Documentação
+
+| Documento | Conteúdo |
+|---|---|
+| [Como começar](docs/COMECAR.md) | Primeiros passos para administrar um servidor |
+| [Novidades](docs/NOVIDADES.md) | O que mudou em cada versão |
+| [Segurança](SECURITY.md) | Cuidados e como avisar uma falha |
+
 ## Atividade
 
 <img src="assets/atividade.svg" width="100%" alt="Contribuições nos últimos 12 meses">
