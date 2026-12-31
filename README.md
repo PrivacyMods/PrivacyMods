@@ -8,7 +8,7 @@
 
 Desenvolvemos e operamos o **PrivacyBOT**, uma plataforma de administração para comunidades no Discord. Vendas, atendimento, recrutamento, segurança e automação em um só produto, configurado por um painel e isolado por servidor.
 
-<picture><source media="(max-width: 600px)" srcset="assets/metricas-leve.svg"><img src="assets/metricas.svg" width="100%" alt="61 comandos, 25 módulos, 174 mil linhas de Python e 937 testes"></picture>
+<picture><source media="(max-width: 600px)" srcset="assets/metricas-leve.svg"><img src="assets/metricas.svg" width="100%" alt="61 comandos, 25 módulos, 175 mil linhas de Python e 941 testes"></picture>
 
 ## PrivacyBOT
 
